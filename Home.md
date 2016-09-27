@@ -1,1 +1,9 @@
-## Wiki Page for the webservices project of Dries Peeters (r0485285).
+## Wiki Page for the webservices project of Dries Peeters.
+
+### What technologies are used.
+* ASP.net
+* Bootstrap
+* Windows Active directory (Kerberos)
+* Windows DNS Server
+* OpenVpn
+* Nagios
