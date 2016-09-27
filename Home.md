@@ -5,5 +5,6 @@
 * Bootstrap
 * Windows Active directory (Kerberos)
 * Windows DNS Server
+* IIS 7
 * OpenVpn
 * Nagios
